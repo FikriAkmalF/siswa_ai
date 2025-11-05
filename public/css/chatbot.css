@@ -1,0 +1,161 @@
+/* chatbot.css */
+
+body {
+    font-family: "Inter", sans-serif;
+    /* Menggunakan Inter sebagai font utama */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    /* Warna latar belakang yang lebih terang */
+    color: #343a40;
+    /* Warna teks yang lebih gelap */
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    color: white;
+    background-color: #28a745;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: #218838;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 50px;
+}
+
+/* Gaya Khusus Chatbot */
+#chat-container {
+    border: 1px solid #dee2e6; /* Border lebih soft */
+    height: 300px; /* Tinggi chat container */
+    overflow-y: scroll;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 15px; /* Sudut membulat */
+    background-color: #ffffff; /* Latar belakang putih */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Bayangan lebih halus */
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.user-message {
+    background-color: #e2f2e5;
+    /* Latar belakang hijau muda untuk pesan user */
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 15px 15px 0 15px;
+    /* Sudut membulat asimetris */
+    text-align: right;
+    align-self: flex-end;
+    /* Memastikan pesan rata kanan */
+    max-width: 75%;
+    /* Batasi lebar pesan */
+    word-wrap: break-word;
+    /* Memastikan teks tidak keluar batas */
+}
+
+.bot-message {
+    background-color: #cfe2ff;
+    /* Latar belakang biru muda untuk pesan bot (inspirasi Bootstrap primary) */
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 15px 15px 15px 0;
+    /* Sudut membulat asimetris */
+    text-align: left;
+    align-self: flex-start;
+    /* Memastikan pesan rata kiri */
+    max-width: 75%;
+    /* Batasi lebar pesan */
+    word-wrap: break-word;
+    /* Memastikan teks tidak keluar batas */
+}
+
+#input-container {
+    display: flex;
+    gap: 10px;
+    max-width: 92%; /* Contoh: Batasi lebar input container menjadi 90% dari parent-nya */
+    margin: 0 auto; /* Pusatkan input container di dalam kolomnya */
+}
+
+#message-input {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: 1px solid #ced4da;
+    /* Border standar Bootstrap */
+    border-radius: 0.25rem;
+    /* Sudut standar Bootstrap */
+    font-size: 1rem;
+}
+
+#message-input:focus {
+    border-color: #86b7fe;
+    /* Warna focus Bootstrap */
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+    /* Bayangan focus Bootstrap */
+}
+
+#send-button {
+    background-color: #28a745;
+    /* Warna hijau sekolah */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s ease-in-out;
+    /* Transisi hover */
+}
+
+#send-button:hover {
+    background-color: #218838;
+    /* Warna hijau lebih gelap saat hover */
+}
+
+.error-message {
+    color: #dc3545;
+    /* Warna merah Bootstrap untuk error */
+    font-size: 0.875em;
+    /* Ukuran font lebih kecil */
+    margin-top: 10px;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.button_prestasi {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: normal;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #218838;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+    /* Penambahan untuk menggeser posisi */
+    margin-left: 20px; /* Geser 20px ke kanan */
+}
+
+/* Efek saat kursor mouse di atas tombol (hover) */
+.button_prestasi:hover {
+    background-color: #218838;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
